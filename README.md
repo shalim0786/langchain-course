@@ -6,7 +6,7 @@ Hands-on implementations of production Agentic AI workflows, tool-calling archit
 
 | Project Branch | Description | Key Stack |
 | :--- | :--- | :--- |
-| [`project/hello-world`](https://github.com/shalim0786/langchain-course/tree/project/hello-world) | Foundational LLM setup and prompt execution | LangChain, Gemini/Groq, `uv` |
+| [`project/prompt-chaining-summarizer`](https://github.com/shalim0786/langchain-course/tree/project/prompt-chaining-summarizer) | LCEL PromptTemplate & Gemini entity summarizer chain | LangChain LCEL, Gemini 3.8 Flash, `uv` |
 | [`project/search-agent`](https://github.com/shalim0786/langchain-course/tree/project/search-agent) | Web search agent with Pydantic structured output enforcement | LangChain, Tavily, Groq, Pydantic |
 | [`project/agents-under-the-hood`](https://github.com/shalim0786/langchain-course/tree/project/agents-under-the-hood) | Custom tool-calling agent with recursion limits & rate-limit backoff | LangChain/LangGraph, Groq |
 | [`project/rag-gist`](https://github.com/shalim0786/langchain-course/tree/project/rag-gist) | End-to-end RAG pipeline comparing Raw LLM, Manual Retrieval & LCEL | Gemini Embeddings, Pinecone, LCEL |
