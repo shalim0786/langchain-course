@@ -1,21 +1,20 @@
-﻿# LangChain & Agentic AI Engineering Portfolio
+﻿# Python Code Interpreter Agent (LangChain + Python REPL + Groq)
 
-Hands-on implementations of production Agentic AI workflows, tool-calling architectures, and Retrieval-Augmented Generation (RAG) pipelines built with LangChain, LangGraph, Gemini, Groq, and Pinecone.
+An autonomous code-execution agent that writes, runs, and verifies Python scripts dynamically using LangChain's `PythonAstREPLTool` for mathematical modeling and data analysis.
 
-## Repository Branches (Course Projects)
+## Key Features
+- **Dynamic Code Execution:** Evaluates generated Python expressions and multi-step scripts via `PythonAstREPLTool`.
+- **Reasoning + Execution Loop:** Combines `ChatGroq` (`openai/gpt-oss-120b`) with tool-calling guardrails to verify numerical outputs rather than relying on token prediction.
 
-| Project Branch | Description | Key Stack |
-| :--- | :--- | :--- |
-| [`project/hello-world`](https://github.com/shalim0786/langchain-course/tree/project/hello-world) | Foundational LLM setup and prompt execution | LangChain, Gemini/Groq, `uv` |
-| [`project/search-agent`](https://github.com/shalim0786/langchain-course/tree/project/search-agent) | Web search agent with Pydantic structured output enforcement | LangChain, Tavily, Groq, Pydantic |
-| [`project/agents-under-the-hood`](https://github.com/shalim0786/langchain-course/tree/project/agents-under-the-hood) | Custom tool-calling agent with recursion limits & rate-limit backoff | LangChain/LangGraph, Groq |
-| [`project/rag-gist`](https://github.com/shalim0786/langchain-course/tree/project/rag-gist) | End-to-end RAG pipeline comparing Raw LLM, Manual Retrieval & LCEL | Gemini Embeddings, Pinecone, LCEL |
-| `project/code-interpreter` | Sandboxed Python code execution & data analysis agent | LangChain, Python REPL *(In Progress)* |
-
-## Quick Start
+## Setup & Run
+1. Install `langchain-experimental` and configure `.env`:
 ~~~bash
-git clone https://github.com/shalim0786/langchain-course.git
-cd langchain-course
-git checkout project/rag-gist
-uv sync
+uv add langchain-experimental
+~~~
+~~~env
+GROQ_API_KEY=your_groq_api_key
+~~~
+2. Run the agent:
+~~~bash
+uv run python src/code_interpreter/main.py
 ~~~
