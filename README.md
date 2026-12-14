@@ -10,7 +10,7 @@ Hands-on implementations of production Agentic AI workflows, tool-calling archit
 | [`project/search-agent`](https://github.com/shalim0786/langchain-course/tree/project/search-agent) | Web search agent with Pydantic structured output enforcement | LangChain, Tavily, Groq, Pydantic |
 | [`project/agents-under-the-hood`](https://github.com/shalim0786/langchain-course/tree/project/agents-under-the-hood) | Custom tool-calling agent with recursion limits & rate-limit backoff | LangChain/LangGraph, Groq |
 | [`project/rag-gist`](https://github.com/shalim0786/langchain-course/tree/project/rag-gist) | End-to-end RAG pipeline comparing Raw LLM, Manual Retrieval & LCEL | Gemini Embeddings, Pinecone, LCEL |
-| `project/code-interpreter` | Sandboxed Python code execution & data analysis agent | LangChain, Python REPL *(In Progress)* |
+| [`project/code-interpreter`](https://github.com/shalim0786/langchain-course/tree/project/code-interpreter) | Python code execution & data analysis agent | LangChain, Python REPL, Groq |
 
 ## Quick Start
 ~~~bash
