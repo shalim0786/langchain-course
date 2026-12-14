@@ -21,7 +21,7 @@ embeddings = GoogleGenerativeAIEmbeddings(
 
 # Gemini LLM
 llm = ChatGoogleGenerativeAI(
-    model="gemini-3.8-flash",
+    model="gemini-3.5-flash-lite",
     google_api_key=os.environ.get("GEMINI_API_KEY"),
     temperature=0,
 )
